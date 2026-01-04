@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tesla Model 3 Suspension, Brakes & Steering | Jay’s Rim Repair</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.topbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  margin-left: 20px;
+  opacity: 0.85;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.hero {
+  padding: 140px 30px 80px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.75;
+}
+
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 90px 30px;
+  border-top: 1px solid #222;
+}
+
+.card {
+  margin-bottom: 90px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 28px;
+}
+
+.card h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.card p {
+  max-width: 760px;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+button {
+  margin-top: 28px;
+  padding: 14px 34px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 40px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+form {
+  max-width: 500px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+}
+
+label {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+footer {
+  padding: 70px 30px;
+  border-top: 1px solid #222;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="logo">Jay’s Rim Repair</div>
+  <a href="#contact">Contact</a>
+  <a href="#book">Request Service</a>
+</div>
+
+<section class="hero">
+  <h1>Tesla Model 3 Suspension, Brakes & Steering</h1>
+  <p>Precision diagnostics and repair by Jay’s Rim Repair — Decatur, GA.</p>
+</section>
+
+<section class="section">
+
+  <div class="card">
+    <img src="https://cdn.prod.website-files.com/62a844ec50904c5e488bef6a/6323a50c2e21c7f2bfc5fa7e_Tesla%20suspension%20repair%20and%20re%5Bplacement.png">
+    <h2>Diagnostics</h2>
+    <div class="price">$250</div>
+    <p>Complete chassis evaluation covering suspension, steering, braking systems, and wear-related components.</p>
+    <button onclick="document.getElementById('book').scrollIntoView()">Request Service</button>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.prod.website-files.com/62a844ec50904c5e488bef6a/6323a37db7ef377738c7022d_Tesla%20subframe%20replacement.png">
+    <h2>Suspension Repair & Replacement</h2>
+    <div class="price">$900</div>
+    <p>Replacement of worn suspension components to restore ride comfort, handling accuracy, and safety.</p>
+    <button onclick="document.getElementById('book').scrollIntoView()">Request Service</button>
+  </div>
+
+  <div class="card">
+    <h2>Subframe Replacement</h2>
+    <div class="price">From $350 (Labor Only)</div>
+    <p>Tesla subframes are not repairable and must be replaced when damaged. Parts not included.</p>
+    <button onclick="document.getElementById('book').scrollIntoView()">Request Service</button>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.prod.website-files.com/62a844ec50904c5e488bef6a/6323a1ff54bc414dbe08ba2b_Tesla%20brake%20system%20repair%20and%20maintenance.png">
+    <h2>Brake System Service</h2>
+    <p>Brake fluid service every 50,000 miles and pad or rotor replacement as needed.</p>
+    <button onclick="document.getElementById('book').scrollIntoView()">Request Service</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/BL9MpRHSm0dHw9u0H9G0/media/691f24659389314a2fb5afca.jpeg">
+    <h2>Rim Repair</h2>
+    <p>Wheel refinishing and cosmetic repair including curb rash correction and restoration.</p>
+    <button onclick="document.getElementById('book').scrollIntoView()">Request Service</button>
+  </div>
+
+</section>
+
+<section class="section" id="book">
+  <h2>Request Service</h2>
+
+  <form action="mailto:weldingjays@yahoo.com" method="POST" enctype="text/plain">
+    <input type="text" name="Name" placeholder="Full Name" required>
+    <input type="email" name="Email" placeholder="Email Address" required>
+    <input type="tel" name="Phone" placeholder="Phone Number" required>
+
+    <label>Preferred Date</label>
+    <input type="date" name="Date" required>
+
+    <label>Preferred Time</label>
+    <input type="time" name="Time" required>
+
+    <select name="Service">
+      <option>Diagnostics</option>
+      <option>Suspension Repair</option>
+      <option>Subframe Replacement</option>
+      <option>Brake Service</option>
+      <option>Rim Repair</option>
+    </select>
+
+    <textarea name="Notes" placeholder="Additional details"></textarea>
+
+    <button type="submit">Submit Request</button>
+  </form>
+</section>
+
+<footer id="contact">
+  <p><strong>Jay’s Rim Repair</strong></p>
+  <p>3311 Glenwood Rd, Decatur, GA 30032</p>
+  <p>Phone: 404-284-7202</p>
+</footer>
+
+</body>
+</html>
